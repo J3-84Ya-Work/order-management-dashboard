@@ -1,6 +1,6 @@
 # Order Management Dashboard
 
-**Live demo:** [order-management-dashboard.vercel.app](https://order-management-dashboard.vercel.app)
+**Live demo:** [order-management-dashboard-seven.vercel.app](https://order-management-dashboard-seven.vercel.app)
 
 Sales-order and production tracking for a packaging-tape manufacturer: sales reps book orders, production sets need dates, management reads the numbers.
 
